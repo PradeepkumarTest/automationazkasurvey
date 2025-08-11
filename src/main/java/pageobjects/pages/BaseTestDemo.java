@@ -19,7 +19,7 @@ import org.testng.annotations.BeforeMethod;
 public class BaseTestDemo {
 	public static WebDriver driver;
 	public loginpage login;
-
+//browser createion
 	public WebDriver getdrivers() throws Exception {
 		FileInputStream fis = new FileInputStream(
 				"C:\\Users\\prash\\eclipse\\survey\\src\\main\\resources\\p.properties");
